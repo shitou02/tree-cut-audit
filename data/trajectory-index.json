@@ -1,0 +1,380 @@
+[
+  {
+    "dataset": "sipu-compound",
+    "method": "MST/D-WCNN25",
+    "cohort": "original",
+    "K": 6,
+    "nodes": 399,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "sipu-compound",
+    "method": "ITM",
+    "cohort": "original",
+    "K": 6,
+    "nodes": 399,
+    "minimum_size": 3,
+    "actual_f1": 0.2962962962962963
+  },
+  {
+    "dataset": "sipu-jain",
+    "method": "MST/D-WCNN25",
+    "cohort": "original",
+    "K": 2,
+    "nodes": 373,
+    "minimum_size": 26,
+    "actual_f1": 1.0
+  },
+  {
+    "dataset": "sipu-jain",
+    "method": "ITM",
+    "cohort": "original",
+    "K": 2,
+    "nodes": 373,
+    "minimum_size": 3,
+    "actual_f1": 0.708029197080292
+  },
+  {
+    "dataset": "pathbased",
+    "method": "MST/D-WCNN25",
+    "cohort": "original",
+    "K": 3,
+    "nodes": 300,
+    "minimum_size": 26,
+    "actual_f1": 0.6888888888888889
+  },
+  {
+    "dataset": "fcps-target",
+    "method": "MST/D-WCNN25",
+    "cohort": "original",
+    "K": 6,
+    "nodes": 770,
+    "minimum_size": 26,
+    "actual_f1": 0.0666648181011535
+  },
+  {
+    "dataset": "fcps-target",
+    "method": "ITM",
+    "cohort": "original",
+    "K": 6,
+    "nodes": 770,
+    "minimum_size": 3,
+    "actual_f1": 0.030352580480327032
+  },
+  {
+    "dataset": "aggregation",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 788,
+    "minimum_size": 26,
+    "actual_f1": 0.9927536231884058
+  },
+  {
+    "dataset": "aggregation",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 788,
+    "minimum_size": 1,
+    "actual_f1": 0.5
+  },
+  {
+    "dataset": "balance-scale",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 625,
+    "minimum_size": 26,
+    "actual_f1": 0.06060606060606061
+  },
+  {
+    "dataset": "balance-scale",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 625,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "cdc-ds16",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 356,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "cdc-ds16",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 356,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "cdc-ds6",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 1000,
+    "minimum_size": 26,
+    "actual_f1": 1.0
+  },
+  {
+    "dataset": "cdc-ds6",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 1000,
+    "minimum_size": 1,
+    "actual_f1": 1.0
+  },
+  {
+    "dataset": "clubench-birds-bones-and-living-habits",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 413,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-birds-bones-and-living-habits",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 413,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-dermatology",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 358,
+    "minimum_size": 26,
+    "actual_f1": 0.6896551724137931
+  },
+  {
+    "dataset": "clubench-dermatology",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 358,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-heart-disease",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 5,
+    "nodes": 297,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-heart-disease",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 5,
+    "nodes": 297,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-orbit-classification-for-prediction-nasa",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 1722,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-orbit-classification-for-prediction-nasa",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 1722,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-siberian-weather-stats",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 1407,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "clubench-siberian-weather-stats",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 1407,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "ecoli",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 8,
+    "nodes": 336,
+    "minimum_size": 26,
+    "actual_f1": 0.02631578947368421
+  },
+  {
+    "dataset": "ecoli",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 8,
+    "nodes": 336,
+    "minimum_size": 1,
+    "actual_f1": 0.3333333333333333
+  },
+  {
+    "dataset": "glass",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 214,
+    "minimum_size": 26,
+    "actual_f1": 0.11428571428571428
+  },
+  {
+    "dataset": "glass",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 6,
+    "nodes": 214,
+    "minimum_size": 1,
+    "actual_f1": 0.2
+  },
+  {
+    "dataset": "milaan9-thyroid",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 215,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "milaan9-thyroid",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 3,
+    "nodes": 215,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "milaan9-zoo",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 7,
+    "nodes": 101,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "sipu-jain",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 2,
+    "nodes": 373,
+    "minimum_size": 1,
+    "actual_f1": 0.02040816326530612
+  },
+  {
+    "dataset": "synthetic-2d-20c-no0",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 20,
+    "nodes": 1517,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "synthetic-2d-20c-no0",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 20,
+    "nodes": 1517,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "synthetic-aml28",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 5,
+    "nodes": 804,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "synthetic-aml28",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 5,
+    "nodes": 804,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "synthetic-clusterincluster",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 2,
+    "nodes": 1012,
+    "minimum_size": 26,
+    "actual_f1": 1.0
+  },
+  {
+    "dataset": "synthetic-clusterincluster",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 2,
+    "nodes": 1012,
+    "minimum_size": 1,
+    "actual_f1": 1.0
+  },
+  {
+    "dataset": "yeast",
+    "method": "MST/D-WCNN25",
+    "cohort": "outside selection",
+    "K": 10,
+    "nodes": 1484,
+    "minimum_size": 26,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "yeast",
+    "method": "MST/D-WCNN25 min1",
+    "cohort": "outside selection",
+    "K": 10,
+    "nodes": 1484,
+    "minimum_size": 1,
+    "actual_f1": 0.0
+  },
+  {
+    "dataset": "shuttle",
+    "method": "CPR",
+    "cohort": "Shuttle",
+    "K": 7,
+    "nodes": 787,
+    "minimum_size": 1,
+    "actual_f1": 0.0022764638927532566
+  }
+]

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and its accompanying manuscript when using these diagnostics."
+title: "Tree Cut Audit"
+type: software
+authors:
+  - given-names: Lianchuan
+    family-names: Shi
+  - given-names: Siyuan
+    family-names: Zhang
+  - given-names: Weikuan
+    family-names: Jia
